@@ -2,7 +2,9 @@
 
 This project uses Lean to verify **Theorem 1** from the following paper:
 
-> Franck Barthe, Paata Ivanisvili, Andreas Malliaris and Xinyuan Xie, *The maximal number of relevant variables of a Boolean function*, [arXiv:XXXX.XXXXX](https://arxiv.org/abs/XXXX.XXXXX).
+> Franck Barthe, Paata Ivanisvili, Andreas Malliaris and Xinyuan Xie, *The maximal number of relevant variables of a Boolean function*.
+>
+> Paper PDF: [paper/maximal-relevant-variables.pdf](paper/maximal-relevant-variables.pdf)
 
 ## Mathematical statements
 
