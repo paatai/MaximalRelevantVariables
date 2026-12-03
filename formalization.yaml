@@ -1,0 +1,35 @@
+project:
+  name: "MaximalRelevantVariables"
+  description: "Verification that the maximal number R_d of relevant variables of a Boolean function of degree at most d satisfies R_d = 2 R_{d-1} + 2 for d ≥ 2, hence R_d = 3·2^{d-1} - 2 for d ≥ 1, as shown in the source."
+  authors:
+    - "Paata Ivanisvili"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Paata Ivanisvili"
+
+classification:
+  arxiv: ["math.CO"]
+
+sources:
+  - title: "The maximal number of relevant variables of a Boolean function"
+    authors:
+      - "Franck Barthe"
+      - "Paata Ivanisvili"
+      - "Andreas Malliaris"
+      - "Xinyuan Xie"
+    id: "arXiv:XXXX.XXXXX"
+    relationship: "formalizes"
+
+automation:
+  methods:
+    - method: "agent"
+      tool_setup: >-
+        AI agents drafted and revised the Lean statement, implemented
+        the proof, and ran verification under human direction.
+
+review:
+  status: "self-assessed"
+  notes: >-
+    The project owner reviewed and approved the statement and definitions
+    before proof development. The solution passed Comparator with Lean,
+    NanoDa, and con-ron.

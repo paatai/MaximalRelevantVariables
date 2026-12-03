@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "MaximalRelevantVariables.walsh_expansion",
+    "MaximalRelevantVariables.walshCoeff_unique",
+    "MaximalRelevantVariables.maxRelevant_isGreatest",
+    "MaximalRelevantVariables.theorem_1"
+  ],
+  "definition_names": [
+    "MaximalRelevantVariables.walshCoeff"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
